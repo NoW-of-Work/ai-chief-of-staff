@@ -52,6 +52,34 @@ Thirteen behaviours. Nine of them can run on a schedule.
 
 ---
 
+## Starter edition
+
+A smaller chief of staff, built for a two-hour hands-on session. You install it, say **"set me up"**, and in about ten minutes it knows who you are, what it can see, and how you write. It asks four questions and finds the rest in your mail, calendar and the web. Then it offers a menu of ten jobs:
+
+| Say | You get |
+|-----|---------|
+| clean up my inbox | A plan, then (once you say yes) labels for everything, and newsletters and promotions marked read and archived |
+| what do I need to know from last week | One page on your week |
+| what have I missed | Unanswered mail and dropped promises |
+| how do I show up | Private feedback from your own sent mail |
+| build my work with me page | A one-page "how to work with me" |
+| market intelligence on AI in my sector | A sourced scan of what peers are doing |
+| set up my daily digest | A short brief every weekday morning |
+| triage my inbox | What needs you, with replies drafted |
+| find a time with Sam next week | Three good times and the email proposing them |
+| convene a boardroom council | Five advisers argue your problem |
+
+Like the full edition, it drafts and never sends, and it runs on Claude and ChatGPT from one source.
+
+| On | Use | Install guide |
+|----|-----|---------------|
+| **Claude** (Cowork) | [`dist/starter/generic/claude/AI Chief of Staff.zip`](dist/starter/generic/claude/) | [INSTALL.md](dist/starter/generic/claude/INSTALL.md) |
+| **ChatGPT** (a project) | [`dist/starter/generic/chatgpt/AI Chief of Staff - ChatGPT.zip`](dist/starter/generic/chatgpt/) | [INSTALL.md](dist/starter/generic/chatgpt/INSTALL.md) |
+
+The source is in `src/starter/`. Rebuild with `python3 build/build_starter.py`.
+
+---
+
 ## The three ideas it is built on
 
 **It drafts, it does not act.** No sending, no booking, no replying. Twelve approval gates, listed in the operating manual, and none of them are negotiable.
