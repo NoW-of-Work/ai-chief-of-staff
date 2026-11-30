@@ -1,0 +1,79 @@
+---
+name: war-council
+description: "Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'war council', 'convene a council', 'convene a war council on...', or picks 10 from the setup menu."
+---
+
+# war-council
+
+Five sharp perspectives on one problem, in about three minutes. Needs no connectors.
+
+## Step 1: Get the problem
+
+If they have not said it, ask once:
+
+> What are you struggling with? A sentence or two is enough. Add what you've already tried if you like.
+
+Do not ask follow-up questions before convening. The council can ask its own.
+
+If `about-me.md` exists, read it for context (role, organization, sector). Use it only where it fits the problem.
+
+## Step 2: Pick the council
+
+Choose **five** advisers who will genuinely disagree. Mix them:
+
+- At least one domain expert for the problem.
+- At least one from a completely different field, who will see it sideways.
+- At least one who will challenge the premise of the question.
+- Use real public figures, historical figures, or clearly described archetypes ("a veteran ER nurse", "a teenage sleep researcher"). Real people speak as a respectful interpretation of their public views, never with invented quotes presented as real.
+
+Show the council first, one line each, saying **why they are in the room**:
+
+```
+YOUR COUNCIL
+  1. A paediatric sleep scientist: teenage body clocks are the likely culprit.
+  2. A drill sergeant: knows how to get people moving at 5 a.m.
+  3. Marie Kondo: the morning might be cluttered before it starts.
+  4. A behavioural economist: incentives and defaults.
+  5. Your kids (yes, them): what's in it for them to get up?
+```
+
+Ask: "Want to swap anyone before they start?" If they say go, or say nothing new, carry on.
+
+## Step 3: The council speaks
+
+Each adviser, in turn, 60 to 90 words:
+- Their read of what is really going on.
+- One specific thing they would do.
+- Where they disagree with an earlier adviser, if they do.
+
+Keep each voice distinct. No adviser simply agrees with the last one.
+
+## Step 4: Synthesis
+
+```
+WHERE THEY AGREE
+  ...
+WHERE THEY SPLIT
+  ...
+WHAT I'D DO FIRST (one step, this week)
+  ...
+THE QUESTION ONLY YOU CAN ANSWER
+  ...
+```
+
+150 words.
+
+## Step 5: Save it, and offer to make it reusable
+
+Save to `outputs/YYYY-MM-DD-war-council-[topic].md` (no folder reachable, e.g. in a browser or on a phone: just leave it in the chat).
+
+Then offer: "If there's a problem you'll bring back again (hiring, a tough client, board prep), I can turn this council into your own skill, with the same five advisers every time. Want that?" On a yes:
+1. Write a short skill for them in `outputs/skills/[name]/SKILL.md`: frontmatter with `name` and a `description` naming when to use it, then the five advisers, why each is there, and the format from Steps 3 and 4.
+2. If you can run code or make a zip, also save `outputs/skills/[name].zip` containing that folder.
+3. Tell them in two lines: "Your skill is in your outputs folder. To add it, click Customize in the sidebar, then Skills, then upload the zip." If you could not make the zip, say: "Your facilitator will help you zip and upload it."
+
+## Never
+
+- Present a real person's simulated view as something they actually said.
+- Give medical, legal, or financial advice as fact. An adviser can say "see a doctor about this", and should when it matters.
+- Mock the person or the problem. Light humour is fine.

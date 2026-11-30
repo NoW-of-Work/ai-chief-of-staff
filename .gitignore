@@ -5,3 +5,6 @@ __pycache__/
 .claude-flow/
 .claude/
 .env
+
+# client builds are private: never commit their locations or contents
+build/clients.local.json
