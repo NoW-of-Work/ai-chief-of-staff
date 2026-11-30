@@ -178,7 +178,7 @@ THE WORLD OUTSIDE
   7. Set up my daily digest
 
 ANY TIME
-  8. Triage my inbox    9. Find a time to meet    10. Convene a war council
+  8. Triage my inbox    9. Find a time to meet    10. Convene a boardroom council
 
 Pick a number, or a few. Everything I make goes into your outputs folder.
 ```

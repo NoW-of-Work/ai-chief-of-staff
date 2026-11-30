@@ -23,4 +23,4 @@
 | scheduling | Calendar (Mail to draft the reply) |
 | work-with-me | Mail or Calendar (Files helps) |
 | market-intel | Web search |
-| war-council | Nothing |
+| boardroom-council | Nothing |

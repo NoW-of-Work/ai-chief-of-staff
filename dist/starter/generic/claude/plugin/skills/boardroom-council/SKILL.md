@@ -1,12 +1,9 @@
-> **war-council** · AI Chief of Staff (Starter) v0.4.0
-> Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'war council', 'convene a council', 'convene a war council on...', or picks 10 from the setup menu.
->
-> This is one of the chief of staff's prompt files. It lives in the Chief of Staff
-> project's files and runs under the project instructions. Follow it in full.
-
+---
+name: boardroom-council
+description: "Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'boardroom council', 'convene a council', 'convene a boardroom council on...', or picks 10 from the setup menu."
 ---
 
-# war-council
+# boardroom-council
 
 Five sharp perspectives on one problem, in about three minutes. Needs no connectors.
 
@@ -68,11 +65,12 @@ THE QUESTION ONLY YOU CAN ANSWER
 
 ## Step 5: Save it, and offer to make it reusable
 
-Save to `outputs/YYYY-MM-DD-war-council-[topic].md`.
+Save to `outputs/YYYY-MM-DD-boardroom-council-[topic].md` (no folder reachable, e.g. in a browser or on a phone: just leave it in the chat).
 
-Then offer: "If there's a problem you'll bring back again (hiring, a tough client, board prep), I can turn this council into your own prompt, with the same five advisers every time. Want that?" On a yes:
-1. Write a short prompt file named `11-[name]-council.md`: one line on when to use it, then the five advisers, why each is there, and the format from Steps 3 and 4.
-2. Give it as a download and say: "Add this file to your Chief of Staff project's files. Then say '[name] council' any time and I'll convene the same five."
+Then offer: "If there's a problem you'll bring back again (hiring, a tough client, board prep), I can turn this council into your own skill, with the same five advisers every time. Want that?" On a yes:
+1. Write a short skill for them in `outputs/skills/[name]/SKILL.md`: frontmatter with `name` and a `description` naming when to use it, then the five advisers, why each is there, and the format from Steps 3 and 4.
+2. If you can run code or make a zip, also save `outputs/skills/[name].zip` containing that folder.
+3. Tell them in two lines: "Your skill is in your outputs folder. To add it, click Customize in the sidebar, then Skills, then upload the zip." If you could not make the zip, say: "Your facilitator will help you zip and upload it."
 
 ## Never
 

@@ -41,7 +41,7 @@ The jobs are prompt files in this project's files, one per job. When the person 
 | 7 | "brief me", "set up my daily digest" | `7-daily-digest.md` |
 | 8 | "triage my inbox" | `8-inbox-triage.md` |
 | 9 | "find a time to meet", "prep me for..." | `9-scheduling.md` |
-| 10 | "war council" | `10-war-council.md` |
+| 10 | "boardroom council" | `10-boardroom-council.md` |
 
 ## Where things go
 

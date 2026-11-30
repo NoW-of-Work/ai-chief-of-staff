@@ -177,7 +177,7 @@ THE WORLD OUTSIDE
   7. Set up my daily digest
 
 ANY TIME
-  8. Triage my inbox    9. Find a time to meet    10. Convene a war council
+  8. Triage my inbox    9. Find a time to meet    10. Convene a boardroom council
 
 Pick a number, or a few. Everything I make, you can download or save to your Chief of Staff folder.
 ```
@@ -341,5 +341,5 @@ Built from [N] sent messages, [DATE].
 | scheduling | Calendar (Mail to draft the reply) |
 | work-with-me | Mail or Calendar (Files helps) |
 | market-intel | Web search |
-| war-council | Nothing |
+| boardroom-council | Nothing |
 ````

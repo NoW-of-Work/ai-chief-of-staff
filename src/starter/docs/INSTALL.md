@@ -63,7 +63,7 @@ It asks you four short questions and reads a little of your sent mail to learn h
 | set up my daily digest | A short brief every weekday morning (arrives on its own while the Claude app is open) |
 | triage my inbox | What needs you, with replies drafted |
 | find a time with Sam next week | Three good times and the email proposing them |
-| convene a war council | Five advisers argue your problem |
+| convene a boardroom council | Five advisers argue your problem |
 | show me the chief of staff menu | The menu again |
 
 ## Safe by design
@@ -106,7 +106,9 @@ Open the project, click the **⋯** (or the settings icon) and choose **Instruct
 
 ## Step 3. Add the eleven prompt files
 
-In the project, click **Add files** (or **Files**, then **Add**) and upload all eleven files from the `prompts` folder, `0-setup.md` to `10-war-council.md`.
+In the project, click **Add files** (or **Files**, then **Add**). In the window that opens, go into the `prompts` folder, select all eleven files at once (Cmd+A on a Mac, Ctrl+A on Windows), and click **Open**. They upload together.
+
+Upload them exactly as they are. There is nothing to open, fill in or change. Each file is one job (`0-setup.md` to `10-boardroom-council.md`), and ChatGPT opens the right one when you ask for that job.
 
 ## Step 4. Connect your email and calendar
 
@@ -145,7 +147,7 @@ Always inside the Chief of Staff project.
 | set up my daily digest | A short brief every weekday morning, run by ChatGPT on a schedule |
 | triage my inbox | What needs you, with replies drafted |
 | find a time with Sam next week | Three good times and the email proposing them |
-| convene a war council | Five advisers argue your problem |
+| convene a boardroom council | Five advisers argue your problem |
 | show me the chief of staff menu | The menu again |
 
 ## Safe by design

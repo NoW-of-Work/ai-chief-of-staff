@@ -62,7 +62,7 @@ It asks you four short questions and reads a little of your sent mail to learn h
 | set up my daily digest | A short brief every weekday morning (arrives on its own while the Claude app is open) |
 | triage my inbox | What needs you, with replies drafted |
 | find a time with Sam next week | Three good times and the email proposing them |
-| convene a war council | Five advisers argue your problem |
+| convene a boardroom council | Five advisers argue your problem |
 | show me the chief of staff menu | The menu again |
 
 ## Safe by design

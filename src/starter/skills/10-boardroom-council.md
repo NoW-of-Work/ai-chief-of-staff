@@ -1,10 +1,10 @@
 ---
-name: war-council
+name: boardroom-council
 order: 10
-description: Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'war council', 'convene a council', 'convene a war council on...', or picks 10 from the setup menu.
+description: Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'boardroom council', 'convene a council', 'convene a boardroom council on...', or picks 10 from the setup menu.
 ---
 
-# war-council
+# boardroom-council
 
 Five sharp perspectives on one problem, in about three minutes. Needs no connectors.
 
@@ -67,10 +67,10 @@ THE QUESTION ONLY YOU CAN ANSWER
 ## Step 5: Save it, and offer to make it reusable
 
 {{#claude}}
-Save to `outputs/YYYY-MM-DD-war-council-[topic].md` (no folder reachable, e.g. in a browser or on a phone: just leave it in the chat).
+Save to `outputs/YYYY-MM-DD-boardroom-council-[topic].md` (no folder reachable, e.g. in a browser or on a phone: just leave it in the chat).
 {{/claude}}
 {{#chatgpt}}
-Save to `outputs/YYYY-MM-DD-war-council-[topic].md`.
+Save to `outputs/YYYY-MM-DD-boardroom-council-[topic].md`.
 {{/chatgpt}}
 
 {{#claude}}
