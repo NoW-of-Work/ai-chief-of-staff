@@ -1,4 +1,4 @@
-> **daily-digest** · AI Chief of Staff (Starter) v0.5.0
+> **daily-digest** · AI Chief of Staff (Starter) v0.5.1
 > A short morning digest: today's meetings that need something, mail that needs the person, what is due, and one line on what the day is for. Can be set up to run every weekday morning. Use when someone says 'daily digest', 'morning brief', 'what does today look like', 'brief me', 'set up my daily digest', or picks 7 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

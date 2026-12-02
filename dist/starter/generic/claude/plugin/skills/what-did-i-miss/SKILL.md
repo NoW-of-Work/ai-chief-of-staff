@@ -10,7 +10,7 @@ The skill people remember. It looks for what slipped, in both directions.
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md`, `my-voice.md`, `connections.md`. If missing, offer `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Needs Mail. Calendar makes it much better. Check both with one read each.
    - No Mail: stop. "I can't see your mail, so I can't tell you what you've missed."
    - Mail but no Calendar: carry on, and say in one clause that meetings are not covered.

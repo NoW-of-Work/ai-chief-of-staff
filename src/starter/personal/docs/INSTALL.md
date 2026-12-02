@@ -37,7 +37,7 @@ Each one opens a sign-in window. Approve it and come back. Connect what you can:
 
 ## Step 4. Connect your Chief of Staff folder (required)
 
-Click **Cowork** at the top of the app and start a new task. When it asks for a folder, make a new one called **Chief of Staff** in your Documents and choose it. Always come back to this same folder.
+Click **New** at the top of the left sidebar. Under the message box, click **Project or folder** and make a new folder called **Chief of Staff** in your Documents and choose it. Always come back to this same folder.
 
 ## Step 5. Say hello
 
@@ -51,6 +51,7 @@ It checks what it can reach, reads your recent mail and calendar to learn who's 
 
 | Say | You get |
 |-----|---------|
+| tell me about my inbox | Your inbox in numbers, its main groups, and real mail buried under the noise. Changes nothing |
 | clean up my inbox | Your inbox in numbers, real mail buried under the noise, then (on a yes) labels and the promotions archived |
 | what happened this week | Your week, and the next two weeks for you and your family |
 | what have I missed | Replies owed, RSVPs, forms, renewals, trials about to charge you, refunds that never came |
@@ -74,6 +75,6 @@ It checks what it can reach, reads your recent mail and calendar to learn who's 
 |--------------|-----------|
 | An error about the manifest or plugin.json | The file was unzipped. Right-click the folder, choose **Compress**, and upload the new zip |
 | Your email provider isn't in the Connectors list | Carry on. Setup notes it, and the gift, trip and council jobs need no email |
-| It doesn't remember you | Start each Cowork task in the same **Chief of Staff** folder |
+| It doesn't remember you | Start each task in the same **Chief of Staff** folder |
 | It got something wrong | Tell it: "that was already handled" or "Leo is 10, not 9". It fixes it and remembers |
 | Menu names look slightly different | Claude updates often. Look for the closest match |

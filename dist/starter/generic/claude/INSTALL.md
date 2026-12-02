@@ -37,7 +37,7 @@ Each one opens a sign-in window. Approve it and come back.
 
 ## Step 4. Connect your Chief of Staff folder (required)
 
-Click **Cowork** at the top of the app and start a new task. When it asks for a folder, make a new one called **Chief of Staff** in your Documents and choose it. This is where your chief of staff keeps everything, as ordinary files you own.
+Click **New** at the top of the left sidebar. Under the message box, click **Project or folder** and make a new folder called **Chief of Staff** in your Documents and choose it. This is where your chief of staff keeps everything, as ordinary files you own.
 
 Setup won't start without this folder. If you forget, it will stop and tell you how to connect it. Always come back to this same folder.
 
@@ -79,5 +79,5 @@ It asks you four short questions and reads a little of your sent mail to learn h
 | No **Upload plugin** option | Your organization may have turned uploads off. Tell us at the session; we have a workaround. |
 | An error about the manifest or plugin.json | The file was unzipped. Right-click the folder, choose **Compress**, and upload the new zip. |
 | Your email isn't in the Connectors list | Your organization may block it. Come anyway: some jobs need no connectors. |
-| It doesn't remember you | Start each Cowork task in the same **Chief of Staff** folder. Using Claude in a browser or on your phone? Your files aren't there; switch to the desktop app. |
+| It doesn't remember you | Start each task in the same **Chief of Staff** folder. Using Claude in a browser or on your phone? Your files aren't there; switch to the desktop app. |
 | Menu names look slightly different | Claude updates often. Look for the closest match, or ask us. |

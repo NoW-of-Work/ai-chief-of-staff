@@ -15,7 +15,7 @@ The thing they read with their first coffee. Under 300 words, every time.
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md`, `my-voice.md`, `connections.md`. If missing, offer `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Check Mail and Calendar with one read each. Build with what you have and say in one line what is missing: "Calendar isn't connected, so meetings aren't in here." Never imply an empty day you cannot see.
 
 ## Build the digest
@@ -40,8 +40,8 @@ Ask one question: "What time should it arrive on weekdays?" Suggest 30 minutes b
 
 Then set it up the best way available, in this order:
 
-1. **If you have a scheduled-task tool** in this session (Cowork has one), offer to create the task with the prompt below, weekdays at their time. Create it only on a yes, and show them where to find, pause, or delete it.
-2. **Otherwise**, give them the prompt below in a copy block and tell them: "To have this arrive on its own, open the Claude desktop app, go to Cowork, open Scheduled (or type /schedule), create a task, paste this, and set it to weekdays at [time]. Until then, just say 'brief me' each morning in your Chief of Staff folder."
+1. **If you have a scheduled-task tool** in this session (the desktop app has one), offer to create the task with the prompt below, weekdays at their time. Create it only on a yes, and show them where to find, pause, or delete it.
+2. **Otherwise**, give them the prompt below in a copy block and tell them: "To have this arrive on its own, open the Claude desktop app, click Scheduled in the left sidebar (or type /schedule), create a task, paste this, and set it to weekdays at [time]. Until then, just say 'brief me' each morning in your Chief of Staff folder."
 
 The prompt must work with no memory of this conversation, so it names the folder:
 

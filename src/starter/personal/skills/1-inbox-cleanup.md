@@ -1,7 +1,7 @@
 ---
 name: inbox-cleanup
 order: 1
-description: Clean up a personal inbox: show what is filling it, propose labels built around the person's life (family, school, travel, home, orders), then, after a yes, label it, mark bulk mail read and archive newsletters and promotions only. Finds real mail buried under the noise and the senders they never open. Never deletes. Use when someone says 'clean up my inbox', 'organize my inbox', 'my inbox is a mess', 'put my email into folders', or picks 1 from the menu.
+description: Clean up a personal inbox: show what is filling it, propose labels built around the person's life (family, school, travel, home, orders), then, after a yes, label it, mark bulk mail read and archive newsletters and promotions only. Finds real mail buried under the noise and the senders they never open. Never deletes. Also gives a read-only overview of the inbox and its main groups. Use when someone says 'tell me about my inbox', 'summarize my inbox', 'what's in my inbox', 'clean up my inbox', 'organize my inbox', 'my inbox is a mess', 'put my email into folders', or picks 1 from the menu.
 ---
 
 # inbox-cleanup
@@ -68,6 +68,14 @@ SENDERS YOU NEVER OPEN (30 days)
 "Found under the noise" is real mail from a real person or about something time-sensitive that is sitting unread in a bulk folder or under a pile. It is the line people remember. Only include what you actually found.
 
 For opened or not, use read/unread status. If the tool cannot tell, say "sent you 46" and leave out "you opened".
+
+## Overview only: "tell me about my inbox"
+
+If they asked what is in their inbox, or to summarize it, rather than to clean it up: do Steps 1 and 2 and the wow move, then stop. Change nothing. Show the major groups as a short table (group, how many, three example senders, one line on what's in it), then the wow move. End with one line:
+
+> Want me to tidy this up? I'll show you the plan first and change nothing until you say yes.
+
+On a yes, carry on from Step 3.
 
 ## Step 3: Propose
 

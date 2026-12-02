@@ -10,7 +10,7 @@ Turns a messy inbox into a handful of labels and a much shorter inbox, with the 
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md`, `connections.md`. If they are missing, say "Let's set you up first" and offer to run `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Mail must be `connected`. Check it with one read. If you cannot see the inbox, say so plainly: "I can't see your inbox, so I can't sort it." Never pretend it is tidy.
 
 ## The rule

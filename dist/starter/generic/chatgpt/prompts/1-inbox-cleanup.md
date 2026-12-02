@@ -1,4 +1,4 @@
-> **inbox-cleanup** · AI Chief of Staff (Starter) v0.5.0
+> **inbox-cleanup** · AI Chief of Staff (Starter) v0.5.1
 > Organize the inbox: propose labels and show exactly which mail goes where, then, after the person says yes, label it, mark bulk mail as read, and archive newsletters and promotional email only. Never deletes. Use when someone says 'clean up my inbox', 'organize my inbox', 'organize my inbox from the last two weeks', 'put my email into folders', or picks 1 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

@@ -10,7 +10,7 @@ A mirror, not a grade. It reads what the person actually sent and tells them how
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md`, `my-voice.md`, `connections.md`. If missing, offer `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Needs Mail, specifically the Sent folder. Check with one read. If you cannot see Sent, stop and say so.
 3. Say once, up front: "This is just for you. Nobody else sees it unless you share it."
 

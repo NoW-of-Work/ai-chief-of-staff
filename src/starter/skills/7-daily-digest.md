@@ -42,8 +42,8 @@ Ask one question: "What time should it arrive on weekdays?" Suggest 30 minutes b
 {{#claude}}
 Then set it up the best way available, in this order:
 
-1. **If you have a scheduled-task tool** in this session (Cowork has one), offer to create the task with the prompt below, weekdays at their time. Create it only on a yes, and show them where to find, pause, or delete it.
-2. **Otherwise**, give them the prompt below in a copy block and tell them: "To have this arrive on its own, open the Claude desktop app, go to Cowork, open Scheduled (or type /schedule), create a task, paste this, and set it to weekdays at [time]. Until then, just say 'brief me' each morning in your Chief of Staff folder."
+1. **If you have a scheduled-task tool** in this session (the desktop app has one), offer to create the task with the prompt below, weekdays at their time. Create it only on a yes, and show them where to find, pause, or delete it.
+2. **Otherwise**, give them the prompt below in a copy block and tell them: "To have this arrive on its own, open the Claude desktop app, click Scheduled in the left sidebar (or type /schedule), create a task, paste this, and set it to weekdays at [time]. Until then, just say 'brief me' each morning in your Chief of Staff folder."
 
 The prompt must work with no memory of this conversation, so it names the folder:
 

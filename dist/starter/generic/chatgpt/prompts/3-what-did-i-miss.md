@@ -1,4 +1,4 @@
-> **what-did-i-miss** · AI Chief of Staff (Starter) v0.5.0
+> **what-did-i-miss** · AI Chief of Staff (Starter) v0.5.1
 > Find the dropped balls: unanswered mail that deserved a reply, promises the person made and has not kept, things others owe them, and meetings with no follow-up. Use when someone says 'what have I missed', 'what's fallen through the cracks', 'what am I forgetting', or picks 3 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

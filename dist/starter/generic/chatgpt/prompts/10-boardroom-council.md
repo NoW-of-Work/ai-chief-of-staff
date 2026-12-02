@@ -1,4 +1,4 @@
-> **boardroom-council** · AI Chief of Staff (Starter) v0.5.0
+> **boardroom-council** · AI Chief of Staff (Starter) v0.5.1
 > Convene a council of five advisers, chosen to fit the problem, who each give their honest take on something the person is struggling with, then a synthesis and a recommended next step. Works on anything from strategy to 'my kids won't wake up for school'. Use when someone says 'boardroom council', 'convene a council', 'convene a boardroom council on...', or picks 10 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

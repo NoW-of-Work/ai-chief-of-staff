@@ -1,4 +1,4 @@
-> **setup** · AI Chief of Staff (Starter) v0.5.0
+> **setup** · AI Chief of Staff (Starter) v0.5.1
 > Set up the AI Chief of Staff Starter in about ten minutes: learn who you are, research your public background, check which tools are connected (mail, calendar, files, transcripts), read your sent mail for context and writing style, then offer a menu of jobs to run. Use when someone says 'set me up', 'set up my chief of staff', 'show me the chief of staff menu', or 'check my connections', or when about-me.md is missing.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

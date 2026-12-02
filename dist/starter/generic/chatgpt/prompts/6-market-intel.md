@@ -1,4 +1,4 @@
-> **market-intel** · AI Chief of Staff (Starter) v0.5.0
+> **market-intel** · AI Chief of Staff (Starter) v0.5.1
 > Sourced market intelligence on any topic in under ten minutes: what AI is doing in the person's sector, what competitors are up to, or something lighter like this year's trending Christmas gifts. Every claim linked to a page that was actually opened. Use when someone says 'market intelligence', 'what's happening with AI in my sector', 'research X for me', 'trending gifts', or picks 6 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

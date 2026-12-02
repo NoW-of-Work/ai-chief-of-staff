@@ -10,7 +10,7 @@ Finds the times, writes the email. The person sends it and books it.
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md` (section 1 for time zone, section 4 for protected time and hard stop), `my-voice.md`, `connections.md`. If missing, offer `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Calendar must be `connected`. Check with one read. Without it, stop: "I can't see your calendar, so I can't tell you when you're free."
 
 ## Mode A: Find a time

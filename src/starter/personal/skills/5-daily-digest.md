@@ -51,8 +51,8 @@ Ask one question: "What time should it arrive each morning? Weekends too?" Sugge
 
 Then set it up the best way available:
 
-1. **If you have a scheduled-task tool** in this session (Cowork has one), offer to create the task with the prompt below at their time. Create it only on a yes, and show them where to find, pause or delete it.
-2. **Otherwise**, give the prompt below in a copy block and say: "To have this arrive on its own, open Cowork, open **Scheduled** (or type /schedule), create a task, paste this, and set the time. Until then, just say 'brief me' each morning in your Chief of Staff folder."
+1. **If you have a scheduled-task tool** in this session (the desktop app has one), offer to create the task with the prompt below at their time. Create it only on a yes, and show them where to find, pause or delete it.
+2. **Otherwise**, give the prompt below in a copy block and say: "To have this arrive on its own, click **Scheduled** in the left sidebar (or type /schedule), create a task, paste this, and set the time. Until then, just say 'brief me' each morning in your Chief of Staff folder."
 
 The prompt must work with no memory of this conversation, so it names the folder:
 

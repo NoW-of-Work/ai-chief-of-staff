@@ -1,4 +1,4 @@
-> **inbox-triage** · AI Chief of Staff (Starter) v0.5.0
+> **inbox-triage** · AI Chief of Staff (Starter) v0.5.1
 > Cut recent mail down to what needs the person: decisions waiting, replies drafted in their voice, and a one-line count of everything left alone. Never sends. Use when someone says 'triage my inbox', 'what's in my inbox', 'anything I need to answer', or picks 8 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

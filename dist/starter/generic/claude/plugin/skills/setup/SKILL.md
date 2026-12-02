@@ -33,9 +33,9 @@ If there is no folder, work out where they are and say only the matching message
 
 | Where they are | Say |
 |----------------|-----|
-| Claude desktop app, Cowork, but no folder chosen | "First, I need a folder to keep your files in. Start a new Cowork task, and when it asks for a folder, make one called **Chief of Staff** in your Documents and choose it. Then say **set me up** again." |
-| Claude desktop app, ordinary chat | "Let's do this in Cowork so I can keep your files on your computer. Click **Cowork** at the top of the app, start a new task, make a folder called **Chief of Staff** in your Documents when it asks, and say **set me up** there." |
-| A web browser or phone (or you cannot tell) | "Setup needs the Claude desktop app, because I keep your files in a folder on your computer. Download it from claude.ai/download, sign in, open **Cowork**, start a task in a new folder called **Chief of Staff**, and say **set me up** there. The plugin is already installed; you don't need to add it again." |
+| Claude desktop app, no folder chosen | "First, I need a folder to keep your files in. Click **New**, then under the message box click **Project or folder** and choose a new folder called **Chief of Staff** in your Documents. Then say **set me up** again." |
+| Claude desktop app, ordinary chat | "Let's connect a folder so I can keep your files on your computer. Click **New**, then under the message box click **Project or folder**, make a new folder called **Chief of Staff** in your Documents, and say **set me up** there." |
+| A web browser or phone (or you cannot tell) | "Setup needs the Claude desktop app, because I keep your files in a folder on your computer. Download it from claude.ai/download, sign in, click **New**, then under the message box choose **Project or folder** and pick a new folder called **Chief of Staff**, and say **set me up** there. The plugin is already installed; you don't need to add it again." |
 
 **2. Make the files.** Once you can write, check the folder for each file below. Create anything missing from this skill's `templates/` folder. Never overwrite a file that already has content.
 

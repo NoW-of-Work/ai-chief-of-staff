@@ -31,9 +31,9 @@ If this session has no folder you can create files in, say only the matching lin
 
 | Where they are | Say |
 |----------------|-----|
-| Claude desktop app, Cowork, no folder chosen | "First, I need a folder to keep your files in. Start a new Cowork task, and when it asks for a folder, make one called **Chief of Staff** in your Documents and choose it. Then say **set me up** again." |
-| Claude desktop app, ordinary chat | "Let's do this in Cowork so I can keep your files on your computer. Click **Cowork** at the top of the app, start a new task, make a folder called **Chief of Staff** in your Documents when it asks, and say **set me up** there." |
-| A web browser or phone (or you cannot tell) | "Setup needs the Claude desktop app, because I keep your files in a folder on your computer. Open the desktop app, go to **Cowork**, start a task in a new folder called **Chief of Staff**, and say **set me up** there." |
+| Claude desktop app, no folder chosen | "First, I need a folder to keep your files in. Click **New**, then under the message box click **Project or folder** and choose a new folder called **Chief of Staff** in your Documents. Then say **set me up** again." |
+| Claude desktop app, ordinary chat | "Let's connect a folder so I can keep your files on your computer. Click **New**, then under the message box click **Project or folder**, make a new folder called **Chief of Staff** in your Documents, and say **set me up** there." |
+| A web browser or phone (or you cannot tell) | "Setup needs the Claude desktop app, because I keep your files in a folder on your computer. Open the desktop app, click **New**, then under the message box choose **Project or folder** and pick a new folder called **Chief of Staff**, and say **set me up** there." |
 
 Once you can write, create anything missing from this skill's `templates/` folder: `CLAUDE.md`, `about-me.md`, `my-voice.md`, `connections.md`, plus `outputs/` and `outputs/drafts/`. Never overwrite a file with content. List the folder to prove it, then say one line:
 
@@ -140,7 +140,7 @@ End every setup with this menu, then stop and wait.
 You're set up. Which of these do you want first?
 
 YOUR INBOX
-  1. Clean up my inbox
+  1. Tell me about my inbox (then clean it up)
   2. What happened this week?
   3. What have I missed? (bills, renewals, RSVPs, replies owed)
   4. Triage my inbox

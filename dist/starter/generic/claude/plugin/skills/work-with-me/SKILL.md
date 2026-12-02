@@ -10,7 +10,7 @@ A one-page user manual the person can hand to a new hire, a new boss, or an assi
 ## Before you start
 
 1. Read `CLAUDE.md`, `about-me.md`, `my-voice.md`, `connections.md`. If missing, offer `setup`.
-   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, go to Cowork, and choose that folder." Then stop.
+   These files live in the Chief of Staff folder on the person's computer. If you cannot reach that folder (for example in a web browser or on a phone), say: "I need your Chief of Staff folder, which is on your computer. Open Claude's desktop app, click New, and choose that folder under **Project or folder**." Then stop.
 2. Best with Mail and Calendar. Works with either. With neither, say so and offer to build it from five quick questions instead.
 3. If `outputs/` already holds a `how-i-show-up` file, read it. It is good evidence.
 

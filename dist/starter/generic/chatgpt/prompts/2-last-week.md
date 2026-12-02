@@ -1,4 +1,4 @@
-> **last-week** · AI Chief of Staff (Starter) v0.5.0
+> **last-week** · AI Chief of Staff (Starter) v0.5.1
 > One page on what the person needs to know from the last seven days of email: decisions made, decisions waiting, asks, deadlines, and what changed. Use when someone says 'what do I need to know from last week', 'summarize my week', 'summarize my email since...', or picks 2 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff
