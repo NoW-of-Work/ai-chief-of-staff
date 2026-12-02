@@ -18,6 +18,12 @@ A client config folder holds:
   rules.md         injected as {{CLIENT_RULES}} into the operating manual
   rules-short.md   injected as {{CLIENT_RULES_SHORT}} into the scheduled digest
   hooks/<name>.md  replaces the default text of the hook with that name
+  "variant"        optional in client.json: "personal" builds from the personal variant
+
+Variants: src/starter/personal/ holds the personal edition (personal email,
+household profile, life-admin jobs). Its skills/ folder is a complete set of its
+own. Its templates/, docs/ and partials/ override the base file of the same
+name; anything it does not have comes from the base source.
 
 Source markup:
   {{#claude}}...{{/claude}}            kept on Claude only
@@ -26,7 +32,8 @@ Source markup:
   {{> name}}                            the partial in src/starter/partials/name.md
   {{MANUAL}} {{AI}} {{VERSION}} {{FOLDER_NAME}} {{CLIENT_RULES}} {{CLIENT_RULES_SHORT}}
 
-Output: generic to dist/starter/generic/<platform>/; each client to its own
+Output: generic to dist/starter/generic/<platform>/, personal to
+dist/starter/personal/claude/; each client to its own
 "out" folder (outside this repo). One zip per platform.
 This script does not touch the full edition's build (build/build.py) or its outputs.
 
@@ -85,9 +92,33 @@ def write(path: Path, content: str) -> None:
 # ----------------------------------------------------------------------------
 
 
+VARIANTS = ("personal",)
+DISPLAY_NAME = {None: "AI Chief of Staff (Starter)", "personal": "AI Chief of Staff (Personal)"}
+
+
+def src_path(edition: dict, rel: str) -> Path:
+    """The variant's file if it has one, else the base source file."""
+    if edition.get("variant"):
+        own = SRC / edition["variant"] / rel
+        if own.is_file():
+            return own
+    return SRC / rel
+
+
+def load_skills(edition: dict) -> list[dict]:
+    folder = SRC / edition["variant"] / "skills" if edition.get("variant") else SRC / "skills"
+    skills = sorted((parse_skill(p) for p in folder.glob("*.md")), key=lambda s: s["order"])
+    orders = [s["order"] for s in skills]
+    if orders != list(range(len(skills))):
+        fail(f"{folder}: skill orders must run 0..{len(skills) - 1}, got {orders}")
+    return skills
+
+
 def load_editions() -> list[dict]:
-    editions = [{"id": "generic", "client": None, "platforms": list(PLATFORMS),
-                 "rules": "", "rules_short": "", "hooks": {}, "out": OUT / "generic"}]
+    editions = [{"id": "generic", "client": None, "variant": None, "platforms": list(PLATFORMS),
+                 "rules": "", "rules_short": "", "hooks": {}, "out": OUT / "generic"},
+                {"id": "personal", "client": None, "variant": "personal", "platforms": ["claude"],
+                 "rules": "", "rules_short": "", "hooks": {}, "out": OUT / "personal"}]
     if not CLIENTS_LIST.is_file():
         print("  no build/clients.local.json: building the generic edition only")
         return editions
@@ -108,9 +139,13 @@ def load_editions() -> list[dict]:
         if (folder / "hooks").is_dir():
             for h in sorted((folder / "hooks").glob("*.md")):
                 hooks[h.stem] = h.read_text(encoding="utf-8")
+        variant = meta.get("variant")
+        if variant is not None and variant not in VARIANTS:
+            fail(f"client {meta['id']}: unknown variant {variant!r}")
         editions.append({
             "id": meta["id"],
             "client": meta["id"],
+            "variant": variant,
             "name": meta.get("name", meta["id"]),
             "platforms": meta["platforms"],
             "rules": (folder / "rules.md").read_text(encoding="utf-8").strip(),
@@ -123,7 +158,7 @@ def load_editions() -> list[dict]:
 
 def render(text: str, platform: str, edition: dict, version: str, where: str) -> str:
     def partial(match: re.Match) -> str:
-        path = SRC / "partials" / f"{match.group(1)}.md"
+        path = src_path(edition, f"partials/{match.group(1)}.md")
         if not path.is_file():
             fail(f"{where}: no partial named {match.group(1)!r}")
         return path.read_text(encoding="utf-8").rstrip("\n")
@@ -213,10 +248,10 @@ def zip_dir(zip_path: Path, base: Path, prefix: str = "") -> None:
 
 def templates(platform: str, edition: dict, version: str) -> dict[str, str]:
     out = {MANUAL_NAME[platform]: render(
-        (SRC / "templates" / "_manual.md").read_text(encoding="utf-8"),
+        src_path(edition, "templates/_manual.md").read_text(encoding="utf-8"),
         platform, edition, version, "templates/_manual.md")}
     for name in PROFILE_FILES:
-        out[name] = render((SRC / "templates" / name).read_text(encoding="utf-8"),
+        out[name] = render(src_path(edition, f"templates/{name}").read_text(encoding="utf-8"),
                            platform, edition, version, f"templates/{name}")
     return out
 
@@ -235,10 +270,10 @@ def build_claude(skills, edition, version, dest: Path) -> None:
             for name, text in tmpl.items():
                 write(plugin / "skills" / "setup" / "templates" / name, text)
 
-    suffix = "" if edition["client"] is None else f"-{edition['client']}"
+    suffix = "".join(f"-{x}" for x in (edition.get("variant"), edition["client"]) if x)
     manifest = {
         "name": f"ai-chief-of-staff-starter{suffix}",
-        "displayName": "AI Chief of Staff (Starter)",
+        "displayName": DISPLAY_NAME[edition.get("variant")],
         "version": version,
         "description": "A simplified AI chief of staff you can set up in ten minutes. "
                        "It drafts. It never sends. Say 'set me up' to start.",
@@ -247,7 +282,7 @@ def build_claude(skills, edition, version, dest: Path) -> None:
         "license": "MIT",
     }
     write(plugin / ".claude-plugin" / "plugin.json", json.dumps(manifest, indent=2) + "\n")
-    write(dest / "INSTALL.md", render((SRC / "docs" / "INSTALL.md").read_text(encoding="utf-8"),
+    write(dest / "INSTALL.md", render(src_path(edition, "docs/INSTALL.md").read_text(encoding="utf-8"),
                                       "claude", edition, version, "docs/INSTALL.md"))
     zip_dir(dest / "AI Chief of Staff.zip", plugin)
     uploads = dest / "skill-uploads"
@@ -286,7 +321,7 @@ def build_chatgpt(skills, edition, version, dest: Path) -> None:
         header = CHATGPT_HEADER.format(name=s["name"], description=desc, version=version)
         write(dest / "prompts" / f"{s['order']}-{s['name']}.md", header + body)
 
-    write(dest / "INSTALL.md", render((SRC / "docs" / "INSTALL.md").read_text(encoding="utf-8"),
+    write(dest / "INSTALL.md", render(src_path(edition, "docs/INSTALL.md").read_text(encoding="utf-8"),
                                       "chatgpt", edition, version, "docs/INSTALL.md"))
     staging = dest.parent / "_chatgpt_zip"
     if staging.exists():
@@ -304,17 +339,12 @@ def main() -> None:
     version = (SRC / "VERSION").read_text(encoding="utf-8").strip()
     print(f"Building AI Chief of Staff Starter v{version}")
 
-    skills = sorted((parse_skill(p) for p in (SRC / "skills").glob("*.md")),
-                    key=lambda s: s["order"])
-    orders = [s["order"] for s in skills]
-    if orders != list(range(len(skills))):
-        fail(f"skill orders must run 0..{len(skills) - 1}, got {orders}")
-
     editions = load_editions()
 
     if OUT.exists():
         shutil.rmtree(OUT)
     for edition in editions:
+        skills = load_skills(edition)
         for platform in edition["platforms"]:
             # only the platform folder is cleared, never anything else beside it
             dest = edition["out"] / platform

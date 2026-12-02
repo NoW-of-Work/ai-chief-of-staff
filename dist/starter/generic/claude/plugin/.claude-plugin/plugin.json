@@ -1,7 +1,7 @@
 {
   "name": "ai-chief-of-staff-starter",
   "displayName": "AI Chief of Staff (Starter)",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "A simplified AI chief of staff you can set up in ten minutes. It drafts. It never sends. Say 'set me up' to start.",
   "author": {
     "name": "The NoW of Work",

@@ -26,12 +26,14 @@ Window: since the last triage in `outputs/`, or the last 24 hours if there is no
 | Decide | Only the person can choose | List: who, the choice, the date it stops being a choice. Max 4 |
 | Reply | Needs words back and nothing else | Draft the reply. Max 5 drafts |
 | Waiting | Someone owes them, or they owe someone | One line each, only if overdue |
-| Left alone | Newsletters, notifications, copied-in, already answered | Count only |
+| Left alone | Newsletters, notifications, copied-in, already answered, and FYI mail whose only honest reply is "thanks" ("no action needed", announcements, reminders) | Count only |
 
 Always-flag senders from `about-me.md` go to Decide or Reply, never Left alone.
 
 ## Drafts
 
+- Only for mail that needs words back. If the honest reply is "thanks" or "noted", it is Left alone, not a draft.
+- Each draft opens its entry with why it was picked, in one clause ("asks you to confirm Thursday").
 - In the person's voice from `my-voice.md`, using the tone for that audience.
 - Under 120 words each.
 - A fact you do not have: write around it and mark `[check]`. Never fill it with something plausible.

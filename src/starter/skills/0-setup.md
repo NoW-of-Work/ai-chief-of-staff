@@ -54,7 +54,7 @@ If there is no folder, work out where they are and say only the matching message
 | `connections.md` | `templates/connections.md` |
 | `outputs/` and `outputs/drafts/` | Create the folders |
 
-**3. Prove it.** List the folder and confirm the four files and `outputs/` are there. Only then report, in one line: `Folder connected: [folder name]. Your files will live here.`
+**3. Prove it.** List the folder and confirm the four files and `outputs/` are there. Only then report, in one line: `Folder connected: [folder name]. Your files will live here.` If the profile files were empty templates, add: "First time here, so I'll build your profile now." Never word a first run as a problem ("I couldn't find your profile").
 
 If the folder already holds other files that are not the chief of staff's (it is someone's Documents or Desktop, not a dedicated folder), say once: "Tip: a dedicated **Chief of Staff** folder keeps things tidy. Want to stop and pick one?" Carry on if they don't.
 {{/claude}}
@@ -71,7 +71,7 @@ If there is no such project yet, say: "Your facilitator will help you create the
 
 **2. Check the profile files.** Look for `about-me.md`, `my-voice.md` and `connections.md` in the project's files.
 - All three there and filled in: this is a re-run. Follow **Re-running** above.
-- Missing, or still holding `[BRACKETS]`: carry on. You will hand them over, filled in, at Step 6.
+- Missing, or still holding `[BRACKETS]`: carry on, and say "First time here, so I'll build your profile now." Never word a first run as a problem. You will hand them over, filled in, at Step 6.
 
 Report in one line: `You're in your Chief of Staff project. Let's set you up.`
 {{/chatgpt}}
@@ -155,6 +155,7 @@ From the last 30 days of mail and the next 14 days of calendar (if connected):
 - **Key people:** the 6 to 8 names they exchange the most mail or meetings with. Name and likely relationship, labelled `(inferred)`.
 - **Live projects:** up to 5, from repeated subject lines and recurring meetings. Labelled `(inferred)`.
 - **Rhythm:** meeting-heavy days, protected blocks, the time after which nothing is ever booked.
+- **Time zone:** from the calendar's settings or event times. If mail and calendar disagree (they travel, or moved), use the calendar and show it on the confirm screen so a wrong one gets caught.
 
 Nothing personal or sensitive about anyone. Names and roles only. Skip any thread that is clearly personal, medical, legal, or HR.
 
@@ -163,6 +164,8 @@ Nothing personal or sensitive about anyone. Names and roles only. Skip any threa
 ## Step 5: Learn the writing style
 
 Only if Mail is connected. Read 20 messages from the **Sent** folder, from the last 60 days, mixing internal and external recipients. Skip one-word replies and forwards.
+
+If there are fewer than 20 usable messages, use what there is. Never refuse to describe the style because the sample is small: fill in what the messages show, write `unknown` for the rest, and set the footer to `Built from [N] sent messages` so a thin sample is visible. Only with no sent mail at all, leave the habits as `unknown` and say so in one line.
 
 Fill in `my-voice.md`: greeting and sign-off habits, typical length, sentence length, formality, spelling convention (Canadian, US or UK), words they use, words they never use, and tone by audience. Quote two real sentences as examples, choosing ones with nothing sensitive in them.
 

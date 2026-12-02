@@ -22,6 +22,10 @@ The skill people remember. It looks for what slipped, in both directions.
 
 Default window: the last 30 days.
 
+## Check before you list
+
+**Before anything goes on the list, look for proof it was already handled.** Search for a later message on the same subject with the same people, in any thread, from anyone: a reply in a new thread, a forward, a "done" from a colleague, a calendar event that settled it. Handled anywhere means it is not missed. One wrong "you missed this" costs more trust than three real misses found.
+
 ## Look for four things
 
 **1. Unanswered.** Mail sent to the person (not copied, not a newsletter) that asks a question or makes a request, where they have not replied and nobody else answered. Older than 2 working days. Rank people on the always-flag list and key people first.
@@ -54,7 +58,7 @@ NO FOLLOW-UP
   Nov 12, Northbank strategy session (4 external). No mail since.
 ```
 
-Mark the three most urgent with a star. Each line: who, what, how long ago, and the source subject line.
+Mark the three most urgent with a star. Each line: who, what, how long ago, and the source subject line. If it is wrong, the person will say so: drop it, say what you missed in one clause, and check the rest of the list for the same mistake.
 
 If nothing slipped, say so, and say what you checked: "Checked 30 days of mail and 22 meetings. Nothing slipped." That sentence is only allowed if you could actually see both.
 

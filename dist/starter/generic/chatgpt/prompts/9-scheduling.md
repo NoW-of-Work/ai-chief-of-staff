@@ -1,4 +1,4 @@
-> **scheduling** · AI Chief of Staff (Starter) v0.4.0
+> **scheduling** · AI Chief of Staff (Starter) v0.5.0
 > Find good times to meet, respecting the person's protected time, and draft the email proposing them. Can also prep a short brief for an upcoming meeting. Never books, accepts, or declines anything. Use when someone says 'find a time to meet with X', 'when am I free', 'schedule a meeting', 'reply to this meeting request', 'prep me for my meeting with X', or picks 9 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

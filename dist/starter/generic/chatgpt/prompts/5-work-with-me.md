@@ -1,4 +1,4 @@
-> **work-with-me** · AI Chief of Staff (Starter) v0.4.0
+> **work-with-me** · AI Chief of Staff (Starter) v0.5.0
 > Build a one-page 'Work with me' user manual for the person: how to reach them, when they are at their best, how they like decisions brought to them, what they value, and what frustrates them, drafted from their mail and calendar and confirmed with them. Use when someone says 'build my work with me page', 'user manual for me', 'how to work with me', or picks 5 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff

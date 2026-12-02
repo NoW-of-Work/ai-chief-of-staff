@@ -1,4 +1,4 @@
-> **what-did-i-miss** · AI Chief of Staff (Starter) v0.4.0
+> **what-did-i-miss** · AI Chief of Staff (Starter) v0.5.0
 > Find the dropped balls: unanswered mail that deserved a reply, promises the person made and has not kept, things others owe them, and meetings with no follow-up. Use when someone says 'what have I missed', 'what's fallen through the cracks', 'what am I forgetting', or picks 3 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff
@@ -23,6 +23,10 @@ The skill people remember. It looks for what slipped, in both directions.
 **Only what actually slipped.** Ten real misses beat forty maybes. 300 words, plus drafts.
 
 Default window: the last 30 days.
+
+## Check before you list
+
+**Before anything goes on the list, look for proof it was already handled.** Search for a later message on the same subject with the same people, in any thread, from anyone: a reply in a new thread, a forward, a "done" from a colleague, a calendar event that settled it. Handled anywhere means it is not missed. One wrong "you missed this" costs more trust than three real misses found.
 
 ## Look for four things
 
@@ -56,7 +60,7 @@ NO FOLLOW-UP
   Nov 12, Northbank strategy session (4 external). No mail since.
 ```
 
-Mark the three most urgent with a star. Each line: who, what, how long ago, and the source subject line.
+Mark the three most urgent with a star. Each line: who, what, how long ago, and the source subject line. If it is wrong, the person will say so: drop it, say what you missed in one clause, and check the rest of the list for the same mistake.
 
 If nothing slipped, say so, and say what you checked: "Checked 30 days of mail and 22 meetings. Nothing slipped." That sentence is only allowed if you could actually see both.
 

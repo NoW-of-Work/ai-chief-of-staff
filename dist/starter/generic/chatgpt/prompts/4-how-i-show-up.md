@@ -1,4 +1,4 @@
-> **how-i-show-up** · AI Chief of Staff (Starter) v0.4.0
+> **how-i-show-up** · AI Chief of Staff (Starter) v0.5.0
 > Honest, private feedback on how the person comes across in writing, based on their own sent email: tone, clarity, responsiveness, and patterns by audience, with two things to keep and two to change. Use when someone says 'how do I show up', 'give me feedback on my emails', 'how do I come across', or picks 4 from the setup menu.
 >
 > This is one of the chief of staff's prompt files. It lives in the Chief of Staff
