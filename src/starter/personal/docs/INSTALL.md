@@ -35,13 +35,24 @@ Still in **Customize**, click **Connectors** and connect what you use:
 
 Each one opens a sign-in window. Approve it and come back. Connect what you can: setup takes stock of the rest.
 
-## Step 4. Connect your Chief of Staff folder (required)
+## Step 4. Make your Chief of Staff project (required)
 
-Click **New** at the top of the left sidebar. Under the message box, click **Project or folder** and make a new folder called **Chief of Staff** in your Documents and choose it. Always come back to this same folder.
+1. Click **Projects** in the left sidebar, then **New project**.
+2. Name it **Chief of Staff**. In the box under the name ("What do you want to work on?"), paste: *You are my personal chief of staff. Use the AI Chief of Staff plugin, and keep everything in the linked Chief of Staff folder.*
+3. Under **Context**, click **+**, then **Link local folder**. Not **Add a folder**: that uploads a copy, and its memory wouldn't save.
+4. Make a new folder called **Chief of Staff** in your Documents, choose it, then click **Create project**.
+
+From now on, start every chat inside this project. That's how you find it again tomorrow.
 
 ## Step 5. Say hello
 
-Type: **set me up**
+Inside your Chief of Staff project, type:
+
+**make a file called test.md in my folder that says hello**
+
+Then open your Chief of Staff folder in Finder. There's your file. That folder is its memory: everything it learns about you lives there, on your computer. (No file? The folder was added, not linked. Remove it from the project and use **Link local folder**.)
+
+Now type: **set me up**
 
 It checks what it can reach, reads your recent mail and calendar to learn who's in your life and what's coming up, and shows you what it found. Fix anything it got wrong (ages and interests help most), and it hands you a menu.
 
@@ -75,6 +86,6 @@ It checks what it can reach, reads your recent mail and calendar to learn who's 
 |--------------|-----------|
 | An error about the manifest or plugin.json | The file was unzipped. Right-click the folder, choose **Compress**, and upload the new zip |
 | Your email provider isn't in the Connectors list | Carry on. Setup notes it, and the gift, trip and council jobs need no email |
-| It doesn't remember you | Start each task in the same **Chief of Staff** folder |
+| It doesn't remember you | Start each chat inside your **Chief of Staff** project, and check the folder is linked, not added |
 | It got something wrong | Tell it: "that was already handled" or "Leo is 10, not 9". It fixes it and remembers |
 | Menu names look slightly different | Claude updates often. Look for the closest match |
